@@ -5,8 +5,7 @@
 ## 시연 영상
 
 아래 링크에서 프로젝트 작동 영상을 확인할 수 있습니다.
-https://youtu.be/O1uvJ6BlT-U
-
+https://youtu.be/GpBLqr2hL4g
 # ESP8266 스마트 디지털 시계 & IoT 웹 제어 대시보드
 
 ESP8266 NodeMCU(ESP-12E), 16×2 I2C LCD, DHT11 온습도 센서를 이용해 제작한 **디지털 시계 및 웹 원격 제어 대시보드** 프로젝트입니다.  
